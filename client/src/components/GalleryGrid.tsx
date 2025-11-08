@@ -1,6 +1,6 @@
 import { useState } from "react";
 import { Button } from "@/components/ui/button";
-import ImageLightbox from "./ImageLightbox";
+import ImageLightbox from "@/components/ImageLightbox";
 
 interface GalleryImage {
   id: string;
