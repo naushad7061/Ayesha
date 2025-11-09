@@ -2,6 +2,7 @@ import { useState } from "react";
 import { Link, useLocation } from "wouter";
 import { Menu, X } from "lucide-react";
 import { Button } from "@/components/ui/button";
+import ThemeToggle from "@/components/ThemeToggle";
 
 export default function Navbar() {
   const [isOpen, setIsOpen] = useState(false);
@@ -49,6 +50,7 @@ export default function Navbar() {
                 Book Appointment
               </Button>
             </Link>
+            <ThemeToggle />
           </div>
 
           <Button
@@ -91,6 +93,9 @@ export default function Navbar() {
                 Book Appointment
               </Button>
             </Link>
+            <div className="flex justify-center pt-2">
+              <ThemeToggle />
+            </div>
           </div>
         </div>
       )}
