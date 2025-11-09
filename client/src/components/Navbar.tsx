@@ -21,25 +21,27 @@ export default function Navbar() {
     <nav className="sticky top-0 z-50 bg-background/95 backdrop-blur supports-[backdrop-filter]:bg-background/60 border-b border-accent/20">
       <div className="max-w-7xl mx-auto px-4">
         <div className="flex items-center justify-between h-16">
-          <Link href="/">
-            <a className="font-serif text-2xl font-bold text-primary hover-elevate active-elevate-2 px-2 py-1 rounded-md" data-testid="link-home">
-              Ayesha <span className="text-accent">Mehndi Art</span>
-            </a>
+          <Link 
+            href="/" 
+            className="font-serif text-2xl font-bold text-primary hover-elevate active-elevate-2 px-2 py-1 rounded-md" 
+            data-testid="link-home"
+          >
+            Ayesha <span className="text-accent">Mehndi Art</span>
           </Link>
 
           <div className="hidden md:flex items-center gap-8">
             {navLinks.map((link) => (
-              <Link key={link.path} href={link.path}>
-                <a
-                  className={`text-sm font-medium transition-colors hover-elevate active-elevate-2 px-3 py-2 rounded-md ${
-                    isActive(link.path)
-                      ? "text-accent font-semibold"
-                      : "text-foreground"
-                  }`}
-                  data-testid={`link-${link.name.toLowerCase()}`}
-                >
-                  {link.name}
-                </a>
+              <Link 
+                key={link.path} 
+                href={link.path}
+                className={`text-sm font-medium transition-colors hover-elevate active-elevate-2 px-3 py-2 rounded-md ${
+                  isActive(link.path)
+                    ? "text-accent font-semibold"
+                    : "text-foreground"
+                }`}
+                data-testid={`link-${link.name.toLowerCase()}`}
+              >
+                {link.name}
               </Link>
             ))}
             <Link href="/contact">
@@ -65,18 +67,18 @@ export default function Navbar() {
         <div className="md:hidden border-t border-accent/20 bg-background">
           <div className="px-4 py-4 space-y-3">
             {navLinks.map((link) => (
-              <Link key={link.path} href={link.path}>
-                <a
-                  className={`block text-sm font-medium hover-elevate active-elevate-2 px-3 py-2 rounded-md ${
-                    isActive(link.path)
-                      ? "text-accent font-semibold"
-                      : "text-foreground"
-                  }`}
-                  onClick={() => setIsOpen(false)}
-                  data-testid={`mobile-link-${link.name.toLowerCase()}`}
-                >
-                  {link.name}
-                </a>
+              <Link 
+                key={link.path} 
+                href={link.path}
+                className={`block text-sm font-medium hover-elevate active-elevate-2 px-3 py-2 rounded-md ${
+                  isActive(link.path)
+                    ? "text-accent font-semibold"
+                    : "text-foreground"
+                }`}
+                onClick={() => setIsOpen(false)}
+                data-testid={`mobile-link-${link.name.toLowerCase()}`}
+              >
+                {link.name}
               </Link>
             ))}
             <Link href="/contact">
