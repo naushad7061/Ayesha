@@ -18,31 +18,51 @@ export default function Footer() {
           <div>
             <h4 className="font-semibold text-lg mb-4">Quick Links</h4>
             <ul className="space-y-2">
-              <Link href="/">
-                <a className="text-primary-foreground/80 hover:text-accent text-sm block hover-elevate active-elevate-2 px-2 py-1 rounded-md -ml-2" data-testid="footer-link-home">
+              <li>
+                <Link 
+                  href="/"
+                  className="text-primary-foreground/80 hover:text-accent text-sm block hover-elevate active-elevate-2 px-2 py-1 rounded-md -ml-2" 
+                  data-testid="footer-link-home"
+                >
                   Home
-                </a>
-              </Link>
-              <Link href="/gallery">
-                <a className="text-primary-foreground/80 hover:text-accent text-sm block hover-elevate active-elevate-2 px-2 py-1 rounded-md -ml-2" data-testid="footer-link-gallery">
+                </Link>
+              </li>
+              <li>
+                <Link 
+                  href="/gallery"
+                  className="text-primary-foreground/80 hover:text-accent text-sm block hover-elevate active-elevate-2 px-2 py-1 rounded-md -ml-2" 
+                  data-testid="footer-link-gallery"
+                >
                   Gallery
-                </a>
-              </Link>
-              <Link href="/services">
-                <a className="text-primary-foreground/80 hover:text-accent text-sm block hover-elevate active-elevate-2 px-2 py-1 rounded-md -ml-2" data-testid="footer-link-services">
+                </Link>
+              </li>
+              <li>
+                <Link 
+                  href="/services"
+                  className="text-primary-foreground/80 hover:text-accent text-sm block hover-elevate active-elevate-2 px-2 py-1 rounded-md -ml-2" 
+                  data-testid="footer-link-services"
+                >
                   Services
-                </a>
-              </Link>
-              <Link href="/about">
-                <a className="text-primary-foreground/80 hover:text-accent text-sm block hover-elevate active-elevate-2 px-2 py-1 rounded-md -ml-2" data-testid="footer-link-about">
+                </Link>
+              </li>
+              <li>
+                <Link 
+                  href="/about"
+                  className="text-primary-foreground/80 hover:text-accent text-sm block hover-elevate active-elevate-2 px-2 py-1 rounded-md -ml-2" 
+                  data-testid="footer-link-about"
+                >
                   About
-                </a>
-              </Link>
-              <Link href="/contact">
-                <a className="text-primary-foreground/80 hover:text-accent text-sm block hover-elevate active-elevate-2 px-2 py-1 rounded-md -ml-2" data-testid="footer-link-contact">
+                </Link>
+              </li>
+              <li>
+                <Link 
+                  href="/contact"
+                  className="text-primary-foreground/80 hover:text-accent text-sm block hover-elevate active-elevate-2 px-2 py-1 rounded-md -ml-2" 
+                  data-testid="footer-link-contact"
+                >
                   Contact
-                </a>
-              </Link>
+                </Link>
+              </li>
             </ul>
           </div>
 
@@ -87,7 +107,19 @@ export default function Footer() {
         </div>
 
         <div className="border-t border-primary-foreground/20 mt-8 pt-6 text-center text-sm text-primary-foreground/60">
-          <p>© {new Date().getFullYear()} Ayesha Mehndi Art. All rights reserved.</p>
+          <p className="mb-2">© {new Date().getFullYear()} Ayesha Mehndi Art. All rights reserved.</p>
+          <p className="text-xs">
+            Designed & Developed by{" "}
+            <a
+              href="https://shadnet.in"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-accent hover:underline font-medium"
+              data-testid="link-shadnet"
+            >
+              Shadnet
+            </a>
+          </p>
         </div>
       </div>
     </footer>
